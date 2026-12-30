@@ -12,7 +12,7 @@ O nome que escreves, as tarefas, notas, calendário, widgets, escolhas e registo
 
 | Quando | Para onde | O que vai |
 | --- | --- | --- |
-| Uma vez por dia, se "Atualizar sozinho" estiver ligado, ou quando procuras atualizações | GitHub | O pedido da versão mais recente e o número da tua versão |
+| Uma vez por dia, se "Atualizar sozinho" estiver ligado, ou quando procuras atualizações | GitHub | O pedido da versão mais recente, que é descarregada se for mais nova, e o número da tua versão |
 | Com o widget do tempo aberto | MET Norway | As coordenadas aproximadas da cidade que escolheste |
 | Quando procuras uma cidade | OpenStreetMap (Nominatim) | O nome que escreveste |
 | Quando escolhes procurar na internet | Google, no teu navegador | O texto da procura |
