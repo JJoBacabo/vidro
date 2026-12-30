@@ -23,6 +23,7 @@ Como em qualquer ligação à internet, estes serviços veem o teu endereço IP.
 
 - O Vidro deteta a tecla Windows e os seus atalhos. Não guarda nem envia o que escreves.
 - Mostra se alguma app está a usar o microfone. Não ouve nem grava som.
+- Lê os nomes dos dispositivos de som e das redes Wi-Fi para os poderes escolher. Não saem do PC.
 - Mostra a música que está a tocar. Essa informação não sai do PC.
 
 ## Versão da Microsoft Store
@@ -51,7 +52,7 @@ Vidro has no accounts, ads or usage statistics. The author receives no data from
 
 **Microsoft Store version.** Updates come from the Store, not from Vidro. When it opens, it still asks GitHub for a small file that can turn off city search. Your data stays in the package folder, and Windows deletes it when you uninstall.
 
-**Keyboard, microphone and music.** Vidro detects the Windows key and its own shortcuts, and does not store or send what you type. It shows whether an app is using the microphone, without listening or recording. The track name stays on your PC.
+**Keyboard, microphone and music.** Vidro detects the Windows key and its own shortcuts, and does not store or send what you type. It shows whether an app is using the microphone, without listening or recording. The track name stays on your PC. So do the names of sound devices and Wi-Fi networks, which it reads so you can choose them.
 
 **Problem reports.** You see the whole report first, and it is only sent if you publish it on GitHub, where it is public.
 
