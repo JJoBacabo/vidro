@@ -25,6 +25,10 @@ Como em qualquer ligação à internet, estes serviços veem o teu endereço IP.
 - Mostra se alguma app está a usar o microfone. Não ouve nem grava som.
 - Mostra a música que está a tocar. Essa informação não sai do PC.
 
+## Versão da Microsoft Store
+
+As atualizações chegam pela Store e o Vidro não as descarrega. Continua a pedir ao GitHub, quando abre, um pequeno ficheiro que permite desligar a procura de cidades. Os teus dados ficam na pasta do pacote e o Windows apaga-os quando desinstalas.
+
 ## Relatórios de problemas
 
 Vês o relatório todo antes de o enviares e só segue se o publicares no GitHub, onde fica público. O Vidro tira o teu nome de utilizador e o nome do PC, mas lê-o antes de publicar.
@@ -44,6 +48,8 @@ Vidro has no accounts, ads or usage statistics. The author receives no data from
 **On your PC.** Your name, tasks, notes, calendar, widgets, choices and error log stay in Vidro's `Dados` folder. If you used the installer, uninstalling Vidro deletes them.
 
 **Sent over the internet.** A daily update check asks GitHub for the latest version and sends your version number. You can turn it off in Quick settings. The weather widget sends the approximate coordinates of your chosen city to MET Norway. City search sends what you type to OpenStreetMap (Nominatim). Web search opens Google in your browser. These services see your IP address, as with any connection.
+
+**Microsoft Store version.** Updates come from the Store, not from Vidro. When it opens, it still asks GitHub for a small file that can turn off city search. Your data stays in the package folder, and Windows deletes it when you uninstall.
 
 **Keyboard, microphone and music.** Vidro detects the Windows key and its own shortcuts, and does not store or send what you type. It shows whether an app is using the microphone, without listening or recording. The track name stays on your PC.
 
