@@ -1,12 +1,16 @@
 # Política de privacidade do Vidro
 
-Em vigor desde 30 de dezembro de 2026. Autor: João Pedro.
+Em vigor desde 31 de dezembro de 2026. Autor: João Pedro.
 
 O Vidro não tem contas, publicidade nem estatísticas de uso. O autor não recebe dados teus, a não ser que os envies.
 
 ## O que fica no teu PC
 
 O nome que escreves, as tarefas, notas, calendário, widgets, escolhas e registo de erros ficam na pasta `Dados` do Vidro. Se instalaste pelo instalador, tudo isto é apagado quando o desinstalas.
+
+**Vagar (opcional).** Se ligares a contagem do tempo, o Vidro regista que app, jogo ou site está à frente e durante quanto tempo, e que apps estão abertas. Dos sites guarda só o nome, nunca o endereço nem o título. A exceção é o YouTube, em que guarda o título do vídeo, e podes desligar isso. Não vê o que escreves nem tira imagens do ecrã. Está desligado até o ligares, a não ser que já usasses a app Vagar neste PC. O histórico fica em `%LocalAppData%\Vagar`, a mesma pasta da app Vagar, e por isso não é apagado quando desinstalas o Vidro. Apagas tudo em Vagar, Escolhas, Apagar o histórico.
+
+**Baterias.** O Vidro pergunta o nível de bateria ao rato, aos fones, ao teclado e aos comandos ligados ao PC. Guarda os níveis durante 45 dias para calcular a autonomia, e uma lista com a marca e o modelo dos aparelhos. Nada disto sai do PC.
 
 ## O que sai para a internet
 
@@ -43,11 +47,15 @@ Perguntas em [github.com/JJoBacabo/vidro/issues](https://github.com/JJoBacabo/vi
 
 ## English
 
-In force since 30 December 2026. Author: João Pedro.
+In force since 31 December 2026. Author: João Pedro.
 
 Vidro has no accounts, ads or usage statistics. The author receives no data from you unless you send it.
 
 **On your PC.** Your name, tasks, notes, calendar, widgets, choices and error log stay in Vidro's `Dados` folder. If you used the installer, uninstalling Vidro deletes them.
+
+**Vagar (optional).** If you turn on time counting, Vidro records which app, game or site is in front and for how long, and which apps are open. For sites it keeps only the name, never the address or title. YouTube is the exception: it keeps the video title, and you can turn that off. It doesn't see what you type and takes no screenshots. It is off until you turn it on, unless you already used the Vagar app on this PC. The history is stored in `%LocalAppData%\Vagar`, shared with the Vagar app, so uninstalling Vidro does not delete it. You can delete it in Vagar, Options, Delete history.
+
+**Batteries.** Vidro asks your mouse, headset, keyboard and controllers for their battery level. It keeps levels for 45 days to work out battery life, and a list of device brands and models. None of this leaves your PC.
 
 **Sent over the internet.** A daily update check asks GitHub for the latest version and sends your version number. You can turn it off in Quick settings. The weather widget sends the approximate coordinates of your chosen city to MET Norway. City search sends what you type to OpenStreetMap (Nominatim). Web search opens Google in your browser. These services see your IP address, as with any connection.
 
