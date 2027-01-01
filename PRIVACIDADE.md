@@ -10,7 +10,7 @@ O nome que escreves, as tarefas, notas, calendário, widgets, escolhas e registo
 
 **Vagar (opcional).** Se ligares a contagem do tempo, o Vidro regista que app, jogo ou site está à frente e durante quanto tempo, e que apps estão abertas. Dos sites guarda só o nome, nunca o endereço nem o título. A exceção é o YouTube, em que guarda o título do vídeo, e podes desligar isso. Não vê o que escreves nem tira imagens do ecrã. Está desligado até o ligares, a não ser que já usasses a app Vagar neste PC. O histórico fica em `%LocalAppData%\Vagar`, a mesma pasta da app Vagar, e por isso não é apagado quando desinstalas o Vidro. Apagas tudo em Vagar, Escolhas, Apagar o histórico.
 
-**Baterias.** O Vidro pergunta o nível de bateria ao rato, aos fones, ao teclado e aos comandos ligados ao PC. Guarda os níveis durante 45 dias para calcular a autonomia, e uma lista com a marca e o modelo dos aparelhos. Nada disto sai do PC.
+**Baterias.** O Vidro pergunta o nível de bateria ao rato, aos fones, ao teclado e aos comandos ligados ao PC. Guarda os níveis durante 45 dias para calcular a autonomia, e uma lista com a marca e o modelo dos aparelhos. Para os AirPods e os Beats, ouve durante uns segundos os avisos de Bluetooth que os aparelhos da Apple por perto enviam e usa o do modelo que tens ligado. Não grava os outros. Nada disto sai do PC, a não ser que o envies num relatório.
 
 ## O que sai para a internet
 
@@ -37,7 +37,7 @@ As atualizações chegam pela Store e o Vidro não as descarrega. Continua a ped
 
 ## Relatórios de problemas
 
-Vês o relatório todo antes de o enviares e só segue se o publicares no GitHub, onde fica público. O Vidro tira o teu nome de utilizador e o nome do PC, mas lê-o antes de publicar.
+Vês o relatório todo antes de o enviares e só segue se o publicares no GitHub, onde fica público. Leva o tamanho dos teus ecrãs e os códigos de modelo dos aparelhos Bluetooth e USB, sem nomes nem endereços. O Vidro tira o teu nome de utilizador e o nome do PC, mas lê o relatório antes de o publicares.
 
 ## Contacto
 
@@ -55,7 +55,7 @@ Vidro has no accounts, ads or usage statistics. The author receives no data from
 
 **Vagar (optional).** If you turn on time counting, Vidro records which app, game or site is in front and for how long, and which apps are open. For sites it keeps only the name, never the address or title. YouTube is the exception: it keeps the video title, and you can turn that off. It doesn't see what you type and takes no screenshots. It is off until you turn it on, unless you already used the Vagar app on this PC. The history is stored in `%LocalAppData%\Vagar`, shared with the Vagar app, so uninstalling Vidro does not delete it. You can delete it in Vagar, Options, Delete history.
 
-**Batteries.** Vidro asks your mouse, headset, keyboard and controllers for their battery level. It keeps levels for 45 days to work out battery life, and a list of device brands and models. None of this leaves your PC.
+**Batteries.** Vidro asks your mouse, headset, keyboard and controllers for their battery level. It keeps levels for 45 days to work out battery life, and a list of device brands and models. For AirPods and Beats, it listens for a few seconds to the Bluetooth signals that nearby Apple devices send, and uses the one for the model you have connected. It does not save the others. None of this leaves your PC unless you send it in a report.
 
 **Sent over the internet.** A daily update check asks GitHub for the latest version and sends your version number. You can turn it off in Quick settings. The weather widget sends the approximate coordinates of your chosen city to MET Norway. City search sends what you type to OpenStreetMap (Nominatim). Web search opens Google in your browser. These services see your IP address, as with any connection.
 
@@ -63,6 +63,6 @@ Vidro has no accounts, ads or usage statistics. The author receives no data from
 
 **Keyboard, microphone and music.** Vidro detects the Windows key and its own shortcuts, and does not store or send what you type. It shows whether an app is using the microphone, without listening or recording. The track name stays on your PC. So do the names of sound devices and Wi-Fi networks, which it reads so you can choose them. If you open the iPhone panel, Vidro reads the notifications Windows keeps, to show them. It doesn't save or send them. Microsoft's own app makes the phone connection.
 
-**Problem reports.** You see the whole report first, and it is only sent if you publish it on GitHub, where it is public.
+**Problem reports.** You see the whole report first, and it is only sent if you publish it on GitHub, where it is public. It includes your screen sizes and the model codes of your Bluetooth and USB devices, without names or addresses.
 
 **Contact.** [github.com/JJoBacabo/vidro/issues](https://github.com/JJoBacabo/vidro/issues). Messages are public.
