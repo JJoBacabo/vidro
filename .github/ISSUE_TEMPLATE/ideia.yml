@@ -1,0 +1,14 @@
+name: Tenho uma ideia / I have an idea
+description: O que gostavas de ver no Vidro. What you would like to see in Vidro.
+title: "[Ideia] "
+body:
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Qual é a ideia? / What is the idea?
+    validations:
+      required: true
+  - type: textarea
+    id: porque
+    attributes:
+      label: Em que é que te ajudava? / How would it help you?

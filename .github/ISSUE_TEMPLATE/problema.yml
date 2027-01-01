@@ -1,0 +1,24 @@
+name: Algo falhou / Something broke
+description: Conta o que aconteceu. Tell me what happened.
+title: "[Problema] "
+body:
+  - type: markdown
+    attributes:
+      value: "Isto é público: não escrevas dados pessoais. / This is public: leave out personal data."
+  - type: textarea
+    id: que
+    attributes:
+      label: O que aconteceu? / What happened?
+      placeholder: "Cliquei em… e… / I clicked… and…"
+    validations:
+      required: true
+  - type: textarea
+    id: relatorio
+    attributes:
+      label: Relatório / Report
+      description: "No Vidro: Centro rápido, Enviar um problema, Copiar. / In Vidro: Quick settings, Report a problem, Copy."
+  - type: input
+    id: pc
+    attributes:
+      label: Versão do Vidro e do Windows / Vidro and Windows version
+      placeholder: "Vidro 1.15, Windows 11 25H2"
