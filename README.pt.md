@@ -24,12 +24,16 @@ Escolhes o tamanho e a cor de cada um, e arrastas para onde fizer sentido. Há h
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="imagens/baterias-pt.jpg" alt="Painel das baterias dos fones e do rato" width="100%"><br><b>Sabes quanto dura a bateria</b><br>O Vidro vê como gastas a do rato e a dos fones, diz-te quanto falta e avisa aos 20% e aos 10%. Lê muitos modelos sem fios, mas ainda não todos.</td>
+<td width="50%" valign="top"><img src="imagens/baterias-pt.gif" alt="Painel das baterias dos fones e do rato" width="100%"><br><b>Sabes quanto dura a bateria</b><br>O Vidro vê como gastas a do rato e a dos fones, diz-te quanto falta e avisa aos 20% e aos 10%. Lê muitos modelos sem fios, mas ainda não todos.</td>
 <td width="50%" valign="top"><img src="imagens/vagar-pt.jpg" alt="Tempo gasto hoje em cada atividade" width="100%"><br><b>Vês para onde foi o teu dia</b><br>O Vagar soma o tempo de cada app e jogo. Está desligado até o ligares, e os números ficam no teu PC.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="imagens/pesquisa-pt.jpg" alt="A pesquisa a fazer uma conta" width="100%"><br><b>Alt+Espaço encontra</b><br>A pesquisa abre apps e ficheiros, e faz contas enquanto escreves.</td>
-<td width="50%" valign="top"><img src="imagens/ficheiros-pt.jpg" alt="A janela dos ficheiros" width="100%"><br><b>Ficheiros mais fáceis de distinguir</b><br>Cada pasta e cada tipo de ficheiro tem a sua cor e o seu símbolo.</td>
+<td width="50%" valign="top"><img src="imagens/dock-pt.gif" alt="A dock a crescer debaixo do rato" width="100%"><br><b>Uma dock que mexe contigo</b><br>As tuas apps crescem quando passas por cima. Um clique abre, outro minimiza.</td>
+<td width="50%" valign="top"><img src="imagens/som-pt.gif" alt="Escolher entre fones, colunas e ecrã" width="100%"><br><b>Trocas de fones em dois toques</b><br>Abres o som na barra de cima e escolhes por onde ouvir.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="imagens/pesquisa-pt.gif" alt="A pesquisa a fazer uma conta" width="100%"><br><b>Alt+Espaço encontra</b><br>A pesquisa abre apps e ficheiros, e faz contas enquanto escreves.</td>
+<td width="50%" valign="top"><img src="imagens/ficheiros-pt.gif" alt="A janela dos ficheiros" width="100%"><br><b>Ficheiros mais fáceis de distinguir</b><br>Cada pasta e cada tipo de ficheiro tem a sua cor e o seu símbolo.</td>
 </tr>
 </table>
 
@@ -37,7 +41,7 @@ Escolhes o tamanho e a cor de cada um, e arrastas para onde fizer sentido. Há h
 
 Mudas o ambiente todo, ou dás uma cor só a um widget.
 
-<img src="imagens/tons-pt.jpg" alt="O mesmo ambiente em escuro, preto, azul, violeta, verde e vermelho" width="100%">
+<img src="imagens/tons-pt.gif" alt="O mesmo ambiente em escuro, preto, azul, violeta, verde e vermelho" width="100%">
 
 ## O que muda
 

@@ -24,12 +24,16 @@ Pick a size and a colour for each one, then drag it where it makes sense. There 
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="imagens/baterias-en.jpg" alt="Battery panel for headphones and mouse" width="100%"><br><b>You know how long the battery will last</b><br>Vidro looks at how you use your mouse and headphones, tells you how long is left and warns you at 20% and 10%. It reads many wireless models, but not all of them yet.</td>
+<td width="50%" valign="top"><img src="imagens/baterias-en.gif" alt="Battery panel for headphones and mouse" width="100%"><br><b>You know how long the battery will last</b><br>Vidro looks at how you use your mouse and headphones, tells you how long is left and warns you at 20% and 10%. It reads many wireless models, but not all of them yet.</td>
 <td width="50%" valign="top"><img src="imagens/vagar-en.jpg" alt="Time spent per activity today" width="100%"><br><b>You see where your day went</b><br>Vagar adds up the time in each app and game. It is off until you turn it on, and the numbers stay on your PC.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="imagens/pesquisa-en.jpg" alt="Search doing a sum" width="100%"><br><b>Alt+Space finds it</b><br>Search opens apps and files, and does sums while you type.</td>
-<td width="50%" valign="top"><img src="imagens/ficheiros-en.jpg" alt="The files window" width="100%"><br><b>Your files, easier to tell apart</b><br>Each folder and file type has its own colour and symbol.</td>
+<td width="50%" valign="top"><img src="imagens/dock-en.gif" alt="The dock growing under the mouse" width="100%"><br><b>A dock that moves with you</b><br>Your apps grow as you move over them. One click opens an app, another one minimises it.</td>
+<td width="50%" valign="top"><img src="imagens/som-en.gif" alt="Choosing between headphones, speakers and screen" width="100%"><br><b>Switch headphones in two clicks</b><br>Open sound in the top bar and choose where to listen.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="imagens/pesquisa-en.gif" alt="Search doing a sum" width="100%"><br><b>Alt+Space finds it</b><br>Search opens apps and files, and does sums while you type.</td>
+<td width="50%" valign="top"><img src="imagens/ficheiros-en.gif" alt="The files window" width="100%"><br><b>Your files, easier to tell apart</b><br>Each folder and file type has its own colour and symbol.</td>
 </tr>
 </table>
 
@@ -37,7 +41,7 @@ Pick a size and a colour for each one, then drag it where it makes sense. There 
 
 Change the whole desktop, or give a single widget its own colour.
 
-<img src="imagens/tons-en.jpg" alt="The same desktop in dark, black, blue, violet, green and red" width="100%">
+<img src="imagens/tons-en.gif" alt="The same desktop in dark, black, blue, violet, green and red" width="100%">
 
 ## What changes
 
