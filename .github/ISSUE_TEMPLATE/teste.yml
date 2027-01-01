@@ -1,0 +1,34 @@
+name: Testei o Vidro / I tried Vidro
+description: Conta como correu no teu PC. Tell me how it went on your PC.
+title: "[Teste] "
+body:
+  - type: markdown
+    attributes:
+      value: "Isto é público: não escrevas dados pessoais. This is public: leave out personal data."
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Que Windows tens? / Which Windows do you have?
+      options:
+        - Windows 11
+        - Windows 10
+    validations:
+      required: true
+  - type: dropdown
+    id: geral
+    attributes:
+      label: Como correu? / How did it go?
+      options:
+        - Tudo bem / All good
+        - Quase tudo bem / Mostly good
+        - Falhou alguma coisa importante / Something important failed
+    validations:
+      required: true
+  - type: input
+    id: fones
+    attributes:
+      label: Que rato e fones sem fios usas, e a bateria apareceu? / Which wireless mouse and headphones do you use, and did the battery show up?
+  - type: textarea
+    id: mudar
+    attributes:
+      label: O que mudavas primeiro? / What would you change first?
