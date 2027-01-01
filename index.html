@@ -77,6 +77,17 @@ button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}:focus-vi
 </style>
 <section id="widgets"><div class="f"><div class="cab"><h2>16 widgets, cada um ao teu gosto</h2><p>Escolhes o tamanho e a cor de cada um, e arrastas para onde fizer sentido.</p></div><div class="co"><div class="seg" id="mt"></div><div class="bol" id="mc"></div></div></div><div id="mos" tabindex="0" aria-label="Widgets"></div></section>
 <style>
+.perto{padding-block:clamp(56px,7vw,100px)}.pg{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(36px,5vw,64px) clamp(20px,3vw,40px);align-items:start}.pg figure{margin:0;grid-column:span 7}.pg figure:nth-child(4n+2),.pg figure:nth-child(4n+3){grid-column:span 5}.pg figure:nth-child(2){margin-top:clamp(0px,7vw,96px)}
+.pg button{position:relative;display:block;width:100%;border:0;padding:0;border-radius:22px;overflow:hidden;background:#15161a;aspect-ratio:16/10;cursor:pointer;box-shadow:0 0 0 1px #ffffff2b}.pg video{display:block;width:100%;height:100%;object-fit:cover}.pg button i{position:absolute;right:12px;bottom:12px;width:34px;height:34px;border-radius:50%;background:#0c0c0dc7;display:grid;place-items:center;opacity:0;transition:opacity .18s}.pg button:hover i,.pg button:focus-visible i,.pg button.par i{opacity:1}.pg i::before{content:"";width:10px;height:12px;border-inline:3px solid #fff;box-sizing:border-box}.pg .par i::before{border:0;width:0;height:0;border-block:6px solid #0000;border-left:10px solid #fff;margin-left:3px}
+.pg h3{font-size:clamp(20px,2vw,25px);line-height:1.15;letter-spacing:-.02em;font-weight:600;margin:16px 0 0}.pg p{margin:6px 0 0;color:var(--dim)}@media(max-width:800px){.pg figure,.pg figure:nth-child(n){grid-column:1/-1;margin-top:0}}
+</style>
+<section class="perto" id="perto"><div class="f"><div class="cab"><h2>O resto vê-se melhor a mexer</h2></div><div class="pg" id="pg">
+<figure><button type="button" data-clip="tons" aria-label="Parar ou continuar"><video muted loop playsinline preload="none"></video><i></i></button><h3>Seis tons de vidro</h3><p>Mudas tudo de uma vez, ou dás uma cor só a um widget.</p></figure>
+<figure><button type="button" data-clip="som" aria-label="Parar ou continuar"><video muted loop playsinline preload="none"></video><i></i></button><h3>Trocas de fones em dois toques</h3><p>Abres o som na barra de cima e escolhes por onde ouvir.</p></figure>
+<figure><button type="button" data-clip="pesquisa" aria-label="Parar ou continuar"><video muted loop playsinline preload="none"></video><i></i></button><h3>Uma pesquisa que também faz contas</h3><p>Alt+Espaço encontra apps e ficheiros.</p></figure>
+<figure><button type="button" data-clip="ficheiros" aria-label="Parar ou continuar"><video muted loop playsinline preload="none"></video><i></i></button><h3>Ficheiros que se distinguem à primeira</h3><p>Cada pasta e cada tipo de ficheiro tem a sua cor e o seu símbolo.</p></figure>
+</div></div></section>
+<style>
 .sai{background:#17181b;padding-block:clamp(56px,7vw,100px)}.sai .f{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 72px;align-items:center}.kb{display:flex;gap:10px;margin:28px 0 14px}.kb kbd{font:600 clamp(20px,3vw,30px)/1 "Segoe UI",system-ui,sans-serif;padding:24px 22px 28px;border-radius:16px;background:linear-gradient(#3a3c42,#26282d);box-shadow:inset 0 1px #ffffff40,inset 0 -6px #0006,0 12px 24px #0007}
 .sai ul{list-style:none;margin:0;padding:0}.sai li{padding:16px 0;border-top:1px solid var(--ris);color:var(--dim)}.sai li b{display:block;color:#fff}.sai li:first-child{border:0}@media(max-width:800px){.sai .f{grid-template-columns:1fr}}
 </style>
@@ -91,5 +102,5 @@ footer{border-top:1px solid var(--ris);padding-block:28px;color:var(--dim);font-
 <ol><li><span>Abre o ficheiro Instalar-Vidro.exe.</span></li><li><span>O Windows pode avisar que não conhece o programa, porque ainda não tem assinatura digital paga. Se o descarregaste daqui, escolhe Mais informações e depois Executar mesmo assim.</span></li><li><span>Escreve o teu nome, escolhe um tom e começa. Para o remover, usa Definições, Aplicações.</span></li></ol></div></section>
 <section class="per"><div class="f"><h2 style="margin-bottom:24px">Antes de instalares</h2><div id="per"></div></div></section>
 <footer><div class="f"><span>© 2027 João Pedro</span><a href="privacidade.html">Privacidade</a><a href="https://github.com/JJoBacabo/vidro/issues">Dizer que algo falhou</a><a href="https://github.com/JJoBacabo/vidro/releases">Novidades de cada versão</a><span>Tempo: MET Norway (CC BY 4.0)</span></div></footer>
-<script src="textos.js?a2f8d79b"></script><script src="vidro.js?c8821ab1"></script>
+<script src="textos.js?9b4a468a"></script><script src="vidro.js?ca8ca915"></script>
 </body></html>

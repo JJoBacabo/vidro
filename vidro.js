@@ -124,7 +124,7 @@ for(const a of D.querySelectorAll('.bt[href$=".exe"]')){a.textContent='Enviar o 
 function avisa(a){const n=a.firstChild,t=n.data;n.data=L('Link copiado');setTimeout(()=>n.data=t,2200)}
 const fixos=[];{const t=D.createTreeWalker(D.body,4);while(t.nextNode()){const n=t.currentNode,x=n.data.trim();if(x&&!n.parentNode.closest('script,style,#pc,#cp,#per,#mos,#pas,#gd,#gb,#gv,nav b'))fixos.push([n,x])}}
 function lingua(){D.documentElement.lang=en?'en':'pt-PT';for(const[n,x]of fixos)n.data=n.data.replace(n.data.trim(),L(x));q('#lg').textContent=en?'Português':'English';D.title=en?'Vidro: dock and widgets for Windows 11, free':'Vidro: dock e widgets para Windows 11, grátis';
-q('#cp').innerHTML=`<h3 class="t"></h3><p class="t">${L('No Windows 11')}</p><p class="t">${L('No Vidro')}</p>`+CP.map((c,i)=>`<h3>${L(c[0])}</h3><p>${L(c[1])}</p><p${i===CP.length-1?' class="u"':''}>${L(c[2])}</p>`).join('');q('#per').innerHTML=PER.map(p=>`<details><summary>${L(p[0])}</summary><p>${L(p[1])}</p></details>`).join('');mostra();tudo();missoes();grandes()}
+q('#cp').innerHTML=`<h3 class="t"></h3><p class="t">${L('No Windows 11')}</p><p class="t">${L('No Vidro')}</p>`+CP.map((c,i)=>`<h3>${L(c[0])}</h3><p>${L(c[1])}</p><p${i===CP.length-1?' class="u"':''}>${L(c[2])}</p>`).join('');q('#per').innerHTML=PER.map(p=>`<details><summary>${L(p[0])}</summary><p>${L(p[1])}</p></details>`).join('');mostra();tudo();missoes();grandes();clips()}
 q('#lg').onclick=()=>{en=!en;try{localStorage.setItem('vidro-lg',en?'en':'pt')}catch(e){}lingua()};
 /* As três peças grandes */
 const GD=['Ficheiros','Navegador','Correio','Música','Jogos','Notas','Definições','Editor','Conversas','Loja'],calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;let gb=1,gp=18,gs=-1,conta2=0;
@@ -139,6 +139,10 @@ g.addEventListener('pointermove',e=>cresce(e.clientX));g.addEventListener('point
 /* Quando aparece, a dock mexe-se uma vez e as barras do tempo enchem */
 new IntersectionObserver((l,o)=>{if(!l[0].isIntersecting)return;o.disconnect();if(calmo)return;const r=g.getBoundingClientRect(),f=Math.min(r.right,innerWidth),t0=performance.now();const p=t=>{const k=Math.max(0,Math.min(1,(t-t0)/1500));if(g.matches(':hover'))return;cresce(k<1?r.left+(f-r.left)*k:null);if(k<1)requestAnimationFrame(p)};requestAnimationFrame(p)},{threshold:.5}).observe(g);
 new IntersectionObserver((l,o)=>{if(l[0].isIntersecting){o.disconnect();q('#gv').classList.remove('por')}},{threshold:.4}).observe(q('#gv'))}
+/* Os clips: só carregam quando se aproximam, só tocam à vista e param com um toque */
+const clips=()=>{for(const b of D.querySelectorAll('[data-clip]')){const v=b.firstElementChild,u=BASE+'clips/'+b.dataset.clip+(en?'-en':'-pt');v.poster=u+'.jpg';if(b.perto&&v.getAttribute('src')!==u+'.mp4'){v.src=u+'.mp4';if(b.vis&&!b.par)v.play().catch(()=>{})}}};
+{const quieto=matchMedia('(prefers-reduced-motion:reduce)').matches,o=new IntersectionObserver(l=>{for(const e of l){const b=e.target;b.perto=b.perto||e.isIntersecting;b.vis=e.intersectionRatio>=.35;clips();const v=b.firstElementChild;if(b.vis&&!b.par)v.play().catch(()=>{});else if(v.src)v.pause()}},{threshold:[0,.35],rootMargin:'120px 0px'});
+for(const b of D.querySelectorAll('[data-clip]')){b.par=quieto;b.classList.toggle('par',quieto);b.onclick=()=>{b.par=!b.par;b.classList.toggle('par',b.par);const v=b.firstElementChild;if(b.par)v.pause();else v.play().catch(()=>{})};o.observe(b)}}
 mede();lingua();const ro=new ResizeObserver(()=>mede());ro.observe(demo.parentNode);D.addEventListener('fullscreenchange',mede);
 q('#demo').vidro={est,W:()=>Ws,conta,L};
 }
