@@ -216,7 +216,7 @@ const TX={
 "Tocas no ícone dos fones, na barra de cima, e escolhes": "You click the headphones icon in the top bar and choose",
 "Bateria do rato e dos fones": "Mouse and headphone battery",
 "Nas Definições, em Bluetooth e dispositivos": "In Settings, under Bluetooth and devices",
-"Na barra de cima, ao encostares o rato ao topo": "In the top bar, when you move the mouse to the top",
+"Na barra de cima, com o rato parado no topo": "In the top bar, when you rest the mouse at the top",
 "Processador, gráfica e memória": "Processor, graphics and memory",
 "No Gestor de Tarefas": "In Task Manager",
 "Em widgets, com o gráfico dos últimos 2 minutos": "In widgets, with a chart of the last 2 minutes",
