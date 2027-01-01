@@ -63,7 +63,7 @@ It also works on more than one screen, hides when a game is full screen, and upd
 | Shortcut | What it does |
 | --- | --- |
 | Windows key | Menu with your apps |
-| Top of the screen, or Win+B | Time, batteries and background apps |
+| Mouse still at the top of the screen, or Win+B | Time, batteries and background apps |
 | Alt+Space | Search |
 | Ctrl+Alt+W | Back to Windows |
 

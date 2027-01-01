@@ -63,7 +63,7 @@ Também funciona com mais do que um ecrã, esconde-se quando um jogo está em ec
 | Atalho | O que faz |
 | --- | --- |
 | Tecla Windows | Menu com as tuas apps |
-| Topo do ecrã, ou Win+B | Horas, baterias e apps em segundo plano |
+| Rato parado no topo do ecrã, ou Win+B | Horas, baterias e apps em segundo plano |
 | Alt+Espaço | Pesquisa |
 | Ctrl+Alt+W | Volta ao Windows |
 
