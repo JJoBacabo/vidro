@@ -6,7 +6,7 @@
 
 **Um ambiente de trabalho em vidro escuro para Windows 11.**<br>Uma dock, 16 widgets e a bateria do rato e dos fones, por cima do Windows que já tens.
 
-<a href="https://github.com/JJoBacabo/vidro/releases/latest/download/Instalar-Vidro.exe"><img src="imagens/descarregar-pt.png" alt="Descarregar grátis" height="47"></a>&nbsp;&nbsp;<a href="https://jjobacabo.github.io/vidro/"><img src="imagens/experimentar-pt.png" alt="Experimentar no navegador" height="47"></a>
+<a href="https://github.com/JJoBacabo/vidro/releases/latest/download/Instalar-Vidro.exe"><img src="imagens/descarregar-pt.png" alt="Descarregar grátis" height="47"></a>&nbsp;&nbsp;<a href="https://jjobacabo.github.io/vidro/"><img src="imagens/experimentar-pt.png" alt="Experimentar no navegador" height="47"></a>&nbsp;&nbsp;<a href="https://discord.gg/5QY6f392vB"><img src="imagens/discord-pt.png" alt="Entrar no Discord" height="47"></a>
 
 Grátis · sem conta · sem anúncios · menos de 6 MB<br>[Read in English](README.md)
 
@@ -79,6 +79,8 @@ O Vidro é novo e há duas coisas por confirmar:
 - **Windows 10.** O Vidro foi testado em Windows 11. No 10 deve funcionar, mas ainda ninguém o confirmou.
 
 Testaste noutra coisa? Também ajuda. **[Conta-me como correu](https://github.com/JJoBacabo/vidro/issues/new?template=teste.yml)**, demora um minuto. É público, por isso não escrevas dados pessoais.
+
+O Vidro também tem um **[Discord](https://discord.gg/5QY6f392vB)**, que acabou de abrir. Mostra o teu ambiente, pede ajuda ou escolhe o cargo Tester para experimentares as versões novas antes de saírem.
 
 Algo falhou, ou tens uma ideia? [Escolhe um formulário aqui](https://github.com/JJoBacabo/vidro/issues/new/choose). Se gostas do Vidro, uma estrela ajuda outras pessoas a encontrá-lo.
 

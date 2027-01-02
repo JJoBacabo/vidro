@@ -6,7 +6,7 @@
 
 **A dark glass desktop for Windows 11.**<br>A dock, 16 widgets and the battery of your mouse and headphones, on top of the Windows you already have.
 
-<a href="https://github.com/JJoBacabo/vidro/releases/latest/download/Instalar-Vidro.exe"><img src="imagens/descarregar-en.png" alt="Download for free" height="47"></a>&nbsp;&nbsp;<a href="https://jjobacabo.github.io/vidro/en/"><img src="imagens/experimentar-en.png" alt="Try it in your browser" height="47"></a>
+<a href="https://github.com/JJoBacabo/vidro/releases/latest/download/Instalar-Vidro.exe"><img src="imagens/descarregar-en.png" alt="Download for free" height="47"></a>&nbsp;&nbsp;<a href="https://jjobacabo.github.io/vidro/en/"><img src="imagens/experimentar-en.png" alt="Try it in your browser" height="47"></a>&nbsp;&nbsp;<a href="https://discord.gg/5QY6f392vB"><img src="imagens/discord-en.png" alt="Join the Discord" height="47"></a>
 
 Free · no account · no ads · under 6 MB<br>[Ler em português](README.pt.md)
 
@@ -79,6 +79,8 @@ Vidro is new, and two things still need someone to confirm them:
 - **Windows 10.** Vidro was tested on Windows 11. It should work on 10, but nobody has confirmed it yet.
 
 Tested it on anything else? That helps too. **[Tell me how it went](https://github.com/JJoBacabo/vidro/issues/new?template=teste.yml)**, it takes a minute. Issues are public, so leave out personal data.
+
+Vidro also has a **[Discord](https://discord.gg/5QY6f392vB)**. It has just opened. Show your desktop, ask for help, or take the Tester role to try new versions before they come out.
 
 Found a problem or have an idea? [Choose a form here](https://github.com/JJoBacabo/vidro/issues/new/choose). If you like Vidro, a star helps other people find it.
 

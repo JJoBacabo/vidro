@@ -1,5 +1,8 @@
 blank_issues_enabled: true
 contact_links:
+  - name: Discord do Vidro / Vidro Discord
+    url: https://discord.gg/5QY6f392vB
+    about: Dúvidas, ajuda e testes de versões novas. Questions, help and testing new versions.
   - name: Site do Vidro / Vidro website
     url: https://jjobacabo.github.io/vidro/
     about: Experimentar no navegador, perguntas e instalação. Browser demo, questions and install steps.
