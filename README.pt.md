@@ -76,6 +76,7 @@ Também funciona com mais do que um ecrã, esconde-se quando um jogo está em ec
 O Vidro é novo e há duas coisas por confirmar:
 
 - **AirPods.** A bateria aparece com o teu modelo?
+- **Portáteis.** A bateria na barra de cima bate certo com a do Windows?
 - **Windows 10.** O Vidro foi testado em Windows 11. No 10 deve funcionar, mas ainda ninguém o confirmou.
 
 Testaste noutra coisa? Também ajuda. **[Conta-me como correu](https://github.com/JJoBacabo/vidro/issues/new?template=teste.yml)**, demora um minuto. É público, por isso não escrevas dados pessoais.

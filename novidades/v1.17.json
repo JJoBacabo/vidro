@@ -1,0 +1,20 @@
+{
+  "en": {
+    "title": "Your laptop's battery, in the top bar",
+    "items": [
+      "The number is inside the battery. It turns green and fills up while charging, drains as you use it and goes red at 20%",
+      "Click it to see how long is left, the last few hours and the forecast",
+      "It is also in the Batteries widget, and Vidro warns you at 20% and 10%"
+    ],
+    "ask": "It was tested with a simulated battery. If you have a laptop, tell us if the numbers match Windows."
+  },
+  "pt": {
+    "title": "A bateria do portátil, na barra de cima",
+    "items": [
+      "O número está dentro da bateria. A carregar fica verde e sobe, a gastar desce, e aos 20% fica vermelha",
+      "Toca nela para veres quanto falta, as últimas horas e a previsão",
+      "Também está no widget Baterias, e o Vidro avisa aos 20% e aos 10%"
+    ],
+    "ask": "Foi testada com uma bateria simulada. Se tens um portátil, diz-nos se os números batem certo com os do Windows."
+  }
+}

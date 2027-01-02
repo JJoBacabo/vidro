@@ -1,0 +1,30 @@
+name: Anunciar no Discord
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      versao:
+        description: Versão, por exemplo v1.17
+        required: true
+      todos:
+        description: Avisar toda a gente (@everyone)
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  anunciar:
+    if: ${{ !github.event.release.prerelease }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 .github/discord.py
+        env:
+          TAG: ${{ github.event.release.tag_name || inputs.versao }}
+          TODOS: ${{ github.event_name == 'release' && 'true' || inputs.todos }}
+          REPO: ${{ github.repository }}
+          GH_TOKEN: ${{ github.token }}
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}

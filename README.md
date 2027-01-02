@@ -76,6 +76,7 @@ It also works on more than one screen, hides when a game is full screen, and upd
 Vidro is new, and two things still need someone to confirm them:
 
 - **AirPods.** Does the battery show up with your model?
+- **Laptops.** Does the battery in the top bar match the one in Windows?
 - **Windows 10.** Vidro was tested on Windows 11. It should work on 10, but nobody has confirmed it yet.
 
 Tested it on anything else? That helps too. **[Tell me how it went](https://github.com/JJoBacabo/vidro/issues/new?template=teste.yml)**, it takes a minute. Issues are public, so leave out personal data.
