@@ -21,8 +21,12 @@ todos = os.environ.get("TODOS", "true") == "true"
 p = {"username": "Vidro", "avatar_url": f"https://raw.githubusercontent.com/{REPO}/main/imagens/icone.png", "content": ("@everyone " if todos else "") + f"Vidro {N} is out · Já saiu o Vidro {N}", "allowed_mentions": {"parse": ["everyone"] if todos else []}, "embeds": [e]}
 json.dump(p, open("/tmp/p.json", "w", encoding="utf-8"), ensure_ascii=False)
 if "--ver" in sys.argv: print(json.dumps(p, ensure_ascii=False, indent=1)); sys.exit()
-url = os.environ.get("DISCORD_WEBHOOK", "").strip()
-if not re.match(r"https://(\w+\.)?discord(app)?\.com/api/webhooks/\d+/", url): sys.exit("Falta o segredo DISCORD_WEBHOOK nas definições do repositório.")
+# O PowerShell pode juntar uma marca invisível ao colar, por isso procura-se o endereço dentro do que lá está.
+segredo = os.environ.get("DISCORD_WEBHOOK", "")
+if not segredo.strip(): sys.exit("Falta o segredo DISCORD_WEBHOOK nas definições do repositório.")
+m = re.search(r"https://(?:\w+\.)?discord(?:app)?\.com/api/webhooks/\d+/[\w-]+", segredo.replace("\0", ""))
+if not m: sys.exit(f"O segredo DISCORD_WEBHOOK não tem um endereço de webhook ({len(segredo)} letras). Abre outra vez o Ligar o Discord.cmd.")
+url = m.group(0)
 c = ["curl", "-sS", "--fail-with-body", "--retry", "3", "-F", "payload_json=</tmp/p.json;type=application/json"] + (["-F", f"files[0]=@{img}"] if img else []) + ["-o", "/tmp/r.json", "-K", "-"]
 r = subprocess.run(c, input=f'url = "{url}?wait=true"', text=True)
 if r.returncode: sys.exit("O Discord não aceitou: " + open("/tmp/r.json").read()[:300])
